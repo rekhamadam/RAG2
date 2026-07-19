@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG Pipeline Simulator</title>
+
+<style>
+/* CSS will go here */
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🧠 RAG Pipeline Simulator</h1>
+        <p>Interactive visualization of Retrieval Augmented Generation</p>
+    </header>
+
+    <section class="pipeline">
+
+        <!-- ========================= -->
+        <!-- INGESTION -->
+        <!-- ========================= -->
+
+        <h2>📥 Data Ingestion Pipeline</h2>
+
+        <div class="card">
+
+            <h3>1. Documents</h3>
+
+            <textarea id="document">
+RAG stands for Retrieval Augmented Generation.
+
+Vector databases store embeddings.
+
+Chunking divides documents into smaller sections.
+
+Embeddings convert text into vectors.
+
+LLMs generate answers using retrieved context.
+            </textarea>
+
+            <button id="btnChunk">
+                Chunk Document
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <h3>2. Chunks</h3>
+
+            <div id="chunks">
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h3>3. Embeddings</h3>
+
+            <div id="embeddings">
+
+            </div>
+
+            <button id="btnEmbedding">
+                Generate Embeddings
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <h3>4. Vector Database</h3>
+
+            <div id="vectorDB">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <hr>
+
+    <!-- ========================= -->
+    <!-- RETRIEVAL -->
+    <!-- ========================= -->
+
+    <section class="retrieval">
+
+        <h2>🔍 Retrieval Pipeline</h2>
+
+        <div class="card">
+
+            <h3>User Question</h3>
+
+            <input
+                id="question"
+                type="text"
+                placeholder="Ask a question..."
+            >
+
+            <button id="btnRetrieve">
+                Retrieve
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Query Embedding</h3>
+
+            <div id="queryEmbedding">
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Semantic Search</h3>
+
+            <div id="semantic">
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h3>BM25 Search</h3>
+
+            <div id="bm25">
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Hybrid Search</h3>
+
+            <div id="hybrid">
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Re-ranking</h3>
+
+            <div id="rerank">
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Prompt Builder</h3>
+
+            <pre id="prompt">
+
+            </pre>
+
+        </div>
+
+        <div class="card">
+
+            <h3>LLM Answer</h3>
+
+            <div id="answer">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <hr>
+
+    <section>
+
+        <h2>📊 Metrics</h2>
+
+        <table border="1" cellpadding="10">
+
+            <tr>
+
+                <th>Metric</th>
+
+                <th>Value</th>
+
+            </tr>
+
+            <tr>
+
+                <td>Chunks</td>
+
+                <td id="metricChunks">0</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Embeddings</td>
+
+                <td id="metricEmbedding">0</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Retrieved</td>
+
+                <td id="metricRetrieved">0</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Latency</td>
+
+                <td id="metricLatency">0 ms</td>
+
+            </tr>
+
+        </table>
+
+    </section>
+
+</div>
+
+<script>
+// JavaScript will go here
+</script>
+
+</body>
+</html>
